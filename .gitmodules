@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "appauth"]
+	path = appauth
+	url = https://github.com/selesnow/appauth
 [submodule "getProxy"]
 	path = getProxy
 	url = https://github.com/selesnow/getproxy
